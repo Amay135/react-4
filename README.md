@@ -25,13 +25,13 @@ This repository contains my fourth React learning project built with React and V
 Clone this repository:
 
 ```bash
-git clone https://github.com/Amay135/react-4.git
+git clone https://github.com/Amay135/react-fundamentals-part-4.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd react-4
+cd react-fundamentals-part-4
 ```
 
 Install dependencies:
@@ -55,7 +55,7 @@ http://localhost:5173
 ## Project Structure
 
 ```text
-react-4/
+react-fundamentals-part-4/
 ├── public/
 ├── src/
 │   ├── components/
